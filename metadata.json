@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Generator",
+  "description": "A premium AI-powered video generator with real-time prompt-driven style simulations, duration limits, custom countdown controls, and local history persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
