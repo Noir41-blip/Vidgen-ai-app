@@ -9,17 +9,10 @@ jobs:
       with:
         distribution: zulu
         java-version: 17
-
-    # This replaces the missing gradlew file by installing Gradle on the machine
-    - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@v4
-
-    # Run the build using the globally installed gradle command
-    - name: Build with Gradle
-      run: gradle assembleDebug
-
+    - uses: gradle/actions/setup-gradle@v4
+    - run: gradle assembleDebug
     - uses: actions/upload-artifact@v4
       with:
         name: app-debug
-        path: app/build/outputs/apk/debug/app-debug.
-        apk
+        path: app/build/outputs/apk/debug/app-debug.apk
+        
